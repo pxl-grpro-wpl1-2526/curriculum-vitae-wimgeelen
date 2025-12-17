@@ -2,11 +2,11 @@ body {
     font-family: Arial;
     background-color: rgb(255, 198, 136);
     color: rgb(0, 0, 0);
+    margin: 0;
 }
 
 .onderdelen {
     border: 3px solid rgb(0, 0, 0);
-    border-radius: 1rem;
 
     width: 50%;
     display: flex;
@@ -34,11 +34,6 @@ p {
     padding-right: 3rem;
 }
 
-.Werkervaring {
-    border-top: 3px solid rgb(0, 0, 0);
-}
-
-
 table,
 td,
 th {
@@ -61,8 +56,22 @@ tr:nth-child(even) {
     background-color: rgb(216, 188, 157);
 }
 
+.Werkervaring {
+    border-top: 3px solid rgb(0, 0, 0);
+}
 
+footer {
+    align-items: center;
+    height: 2rem;
+    margin-top: 2rem;
+    display: flex;
+    background-color: rgb(254 221 185);
+    flex-direction: row;
+    justify-content: space-between;
+}
 
-/* li {
-    border-bottom: 3px solid rgb(0, 0, 0);
-} */
+a {
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
