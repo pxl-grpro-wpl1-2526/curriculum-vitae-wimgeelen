@@ -46,27 +46,34 @@ p {
     padding-right: 3rem;
 }
 
-table,
-td,
-th {
-    border: 3px solid rgb(0, 0, 0);
-    text-align: center;
-    margin: auto;
-    margin-bottom: 1rem;
+@media screen and (min-width: 992px) {
+
+    table,
+    td,
+    th {
+        border: 3px solid rgb(0, 0, 0);
+        text-align: center;
+        margin: auto;
+        margin-bottom: 1rem;
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 80%;
+    }
+
+    tr:nth-child(odd) {
+        background-color: rgb(232, 204, 175);
+    }
+
+    tr:nth-child(even) {
+        background-color: rgb(216, 188, 157);
+    }
 }
 
-table {
-    border-collapse: collapse;
-    width: 80%;
-}
 
-tr:nth-child(odd) {
-    background-color: rgb(232, 204, 175);
-}
 
-tr:nth-child(even) {
-    background-color: rgb(216, 188, 157);
-}
+
 
 .Werkervaring {
     border-top: 3px solid rgb(0, 0, 0);
