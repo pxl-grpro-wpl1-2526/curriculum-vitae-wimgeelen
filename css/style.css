@@ -5,6 +5,22 @@ body {
     margin: 0;
 }
 
+h1 {
+    text-align: center;
+}
+
+img {
+    border-radius: 50%;
+    width: 15%;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
+img:hover {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
 .onderdelen {
     border: 3px solid rgb(0, 0, 0);
 
@@ -19,10 +35,6 @@ body {
 
 .onderdelen:hover {
     background-color: rgb(246, 221, 194);
-}
-
-h1 {
-    text-align: center;
 }
 
 h3 {
