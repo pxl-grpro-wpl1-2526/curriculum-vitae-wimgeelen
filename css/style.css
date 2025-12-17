@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    background-color: rgb(255, 198, 136);
+    color: rgb(0, 0, 0);
+}
+
+.onderdelen {
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 1rem;
+
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+    margin-top: 2rem;
+    background-color: rgb(254 221 185);
+}
+
+.onderdelen:hover {
+    background-color: rgb(246, 221, 194);
+}
+
+h1 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+p {
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+
+.Werkervaring {
+    border-top: 3px solid rgb(0, 0, 0);
+}
+
+
+
+/* li {
+    border-bottom: 3px solid rgb(0, 0, 0);
+} */
